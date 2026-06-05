@@ -1,0 +1,44 @@
+1. Lẩu Mắm – “Đặc Sản Quốc Dân” Của Miền Tây
+Bạn có dám thử một nồi lẩu có mùi “nồng nàn” nhưng càng ăn càng ghiền? Đó chính là lẩu mắm – linh hồn của ẩm thực miền Tây. Nước lẩu nấu từ mắm cá linh, cá sặc, sánh đậm, bốc khói nghi ngút, cho thêm cá, tôm, thịt heo quay và cả rổ rau đồng quê: bông súng, rau nhút, kèo nèo, bông điên điển…
+Một bữa lẩu mắm giống như “khu vườn miền Tây” thu nhỏ trong nồi. Ăn một miếng, bạn sẽ thấy vị mặn mà, cay nồng, chua thanh hòa quyện cực kỳ cuốn hút. Đây là món mà ai đến miền Tây cũng nên thử ít nhất một lần.
+2. Cá Linh Bông Điên Điển – Món Quà Mùa Nước Nổi
+Mùa nước nổi (từ tháng 8 đến tháng 11), miền Tây rộn ràng với món cá linh non và bông điên điển vàng rực. Cá linh bé, xương mềm, đem chiên giòn hay nấu canh chua cùng bông điên điển đều ngon “quên lối về”.
+Thú vị nhất là vị chua thanh của me, vị bùi của cá, vị giòn mát của bông điên điển hòa lại, ăn kèm cơm trắng thì tuyệt hảo. Người miền Tây vẫn nói: “Ai chưa ăn cá linh bông điên điển là chưa biết mùa nước nổi”. Thử một lần, bạn sẽ hiểu vì sao món ăn này gắn liền với ký ức của biết bao người dân sông nước.
+3. Bún Cá Miền Tây – Tô Bún Đậm Hồn Sông Nước
+Bạn thích một bữa sáng vừa no bụng, vừa chuẩn “vị miền Tây”? Hãy thử bún cá! Tô bún đầy ắp với cá lóc đồng luộc, nước lèo nấu từ xương cá trong veo, thơm lừng nghệ và sả. Thêm vào đó là rau sống phong phú: rau muống bào, bông súng, húng thơm…
+Mỗi muỗng đưa lên miệng là sự kết hợp thanh ngọt, cay nhẹ, vừa quen vừa lạ. Không cầu kỳ, không sang trọng, bún cá miền Tây chính là món ăn làm nên bản sắc giản dị mà đậm đà của vùng đất này.
+4. Cá Lóc Nướng Trui – Mộc Mạc Giữa Đồng Quê
+Bạn đã bao giờ thấy một con cá nướng… không cần tẩm ướp, chỉ xiên bằng cây tre và vùi trong rơm lửa cháy bập bùng? Đó chính là cá lóc nướng trui – món ăn đậm chất đồng quê miền Tây. Lớp da cháy xém, thịt bên trong trắng ngọt, chấm muối ớt hay mắm nêm rồi cuốn cùng rau vườn, bún tươi, chỉ cần một miếng là muốn gọi thêm cả con.
+Cá lóc nướng trui không chỉ là món ăn, mà còn là “nghi thức” gắn với những buổi tụ họp bạn bè bên ruộng lúa. Nếu muốn cảm nhận sự dân dã đúng nghĩa, đây là lựa chọn số 1.
+5. Chuột Đồng Nướng Lu – Nghe Lạ Nhưng Ngon Khó Tả
+Nghe tên có thể khiến bạn e dè, nhưng chuột đồng nướng lu lại là đặc sản “chuẩn miền Tây”. Chuột bắt ở ruộng lúa, thịt chắc ngọt, ướp gia vị rồi nướng trong lu đất cho đến khi vàng ruộm, thơm lừng. Thịt chuột đồng ngon chẳng kém gà ta, ăn kèm rau sống, dưa leo, chấm muối ớt thì đúng là “bắt vị”. Người miền Tây coi đây là món ăn quen thuộc, còn du khách thì thường bất ngờ vì… quá ngon so với tưởng tượng. Nếu bạn đủ can đảm thử, chắc chắn sẽ có trải nghiệm đáng nhớ.
+6. Bánh Xèo Miền Tây – Giòn Rụm Ngập Rau
+Bạn có sẵn sàng “chinh phục” chiếc bánh xèo to bằng cả cái chảo? Bánh xèo miền Tây nổi tiếng với lớp vỏ vàng ruộm, giòn rụm, nhân đầy đặn tôm, thịt, giá đỗ. Điểm đặc biệt nhất chính là rau ăn kèm: nào là lá xoài non, lá đinh lăng, rau cải, lá cóc non…
+Cuốn bánh xèo trong bánh tráng, thêm rau đủ loại rồi chấm nước mắm chua ngọt – hương vị giòn béo, thanh mát hòa quyện làm bạn muốn ăn mãi không dừng. Không chỉ ngon, bánh xèo miền Tây còn là “món ăn gắn kết” – cả nhà cùng ngồi, cùng đổ bánh, cùng thưởng thức.
+7. Hủ Tiếu Mỹ Tho – Tô Hủ Tiếu Quốc Dân
+Nhắc đến Mỹ Tho (Tiền Giang), không thể bỏ qua hủ tiếu. Tô hủ tiếu với sợi dai trong, nước dùng hầm từ xương ngọt thanh, điểm thêm tôm, thịt bằm, gan heo và tóp mỡ giòn tan. Có thể ăn khô với nước sốt đậm đà hoặc ăn nước tùy thích.
+Người miền Tây coi hủ tiếu Mỹ Tho là “bữa sáng quốc dân”, vừa ngon, vừa chắc bụng để bắt đầu một ngày mới. Điều thú vị là bạn có thể bắt gặp quán hủ tiếu ở khắp con hẻm, con đường – mỗi quán lại có bí quyết riêng, khiến hương vị không bao giờ nhàm chán.
+8. Cá Kèo Nướng Muối Ớt – Vị Mặn Mòi Từ Sông Rạch
+Miền Tây là xứ sở của cá kèo – loài cá nhỏ bé nhưng thịt ngọt và chắc. Người dân thường bắt cá kèo từ sông rạch, rửa sạch rồi ướp muối ớt, đem nướng trên bếp than hồng. Khi mỡ cá nhỏ giọt xuống than, mùi thơm bốc lên lan tỏa cả góc sân. Thịt cá béo béo, cay cay, ăn kèm rau sống và muối tiêu chanh là đúng “chất miền Tây”. Món này thường xuất hiện trong những buổi chiều mát, khi cả nhà quây quần bên bếp than đỏ rực, vừa nướng cá vừa trò chuyện rôm rả.
+9. Lẩu Cá Kèo Lá Giang – Chua Cay Hấp Dẫn
+Khác với cá kèo nướng, lẩu cá kèo mang hương vị nhẹ nhàng hơn nhờ lá giang chua dịu. Những con cá kèo tươi rói thả vào nồi nước lèo sôi sùng sục, ăn kèm lá giang, rau muống, rau nhút… Mùi tanh của cá được lá giang “hóa giải” thành vị chua thanh, khiến nước lẩu trở nên dễ ăn và cực kỳ cuốn hút. Nồi lẩu nóng hổi này rất thích hợp cho những buổi tối trời se lạnh, vừa ăn vừa hít hà cay nồng. 
+10. Gỏi Sầu Đâu – Vị Đắng Mà Nhớ Lâu
+Nghe tên có vẻ lạ, nhưng gỏi sầu đâu là món đặc trưng ở An Giang và một số tỉnh giáp Campuchia. Lá sầu đâu có vị đắng, nhưng khi trộn cùng cá khô, tôm khô, xoài chua và nước mắm me thì vị đắng ấy lại trở thành “gia vị bí mật”. Ăn miếng đầu hơi nhăn mặt, nhưng càng ăn càng thấy vị chát đắng hòa cùng chua – ngọt – mặn – cay, tạo cảm giác đặc biệt khó quên.
+11. Gỏi Bông Súng – Vị Tươi Mát Giữa Miền Sông Nước
+Ở miền Tây, bông súng không chỉ để ngắm mà còn để ăn. Những cọng bông súng giòn giòn, trắng nõn, được chẻ nhỏ rồi trộn cùng tôm luộc, thịt ba chỉ, thêm ít đậu phộng rang giòn và nước mắm chua ngọt. Gắp một đũa, bạn sẽ cảm nhận vị thanh mát của bông súng, vị ngọt của tôm, béo của thịt và bùi bùi từ đậu phộng – tất cả hòa quyện trong thứ nước mắm pha vừa miệng. 
+12. Bánh Tét Lá Cẩm Cần Thơ – Sắc Màu Ngày Tết
+Nếu bánh tét miền Nam thường gói bằng lá chuối xanh thì ở Cần Thơ, người dân dùng lá cẩm để nhuộm nếp thành màu tím bắt mắt. Khi cắt bánh, lớp nếp tím ôm lấy nhân đậu xanh, thịt mỡ vàng ươm, tạo nên bức tranh ẩm thực đẹp mắt. Bánh dẻo, béo, mặn ngọt hài hòa, thường xuất hiện trong dịp Tết Nguyên Đán nhưng giờ đây bạn có thể tìm thấy quanh năm. 
+13. Bánh Pía Sóc Trăng – Ngọt Ngào Khó Quên
+Bánh pía là niềm tự hào của Sóc Trăng – nơi có cộng đồng người Hoa sinh sống lâu đời. Bánh được làm từ lớp vỏ nhiều tầng mỏng mịn, bọc nhân sầu riêng, đậu xanh, trứng muối hoặc khoai môn. Cắn một miếng, mùi sầu riêng lan tỏa, vị ngọt béo kết hợp với chút mặn từ trứng muối tạo nên hương vị khó lẫn. 
+14. Nem Lai Vung (Đồng Tháp) – Chua Chua Ngọt Ngọt Vừa Ăn Vặt Vừa Làm Quà
+Ai từng ghé Đồng Tháp chắc đã nghe câu “Đi ngang Lai Vung nhớ mua nem về”. Nem ở đây được gói bằng lá chuối, bên trong là thịt heo lên men chua nhẹ, xen chút ngọt và cay từ tiêu, tỏi. Khi ăn, nem giòn, vị chua thanh hòa cùng vị mặn ngọt vừa phải, khiến bạn cứ muốn nhâm nhi mãi. Nem Lai Vung không chỉ ngon để ăn liền mà còn là đặc sản nổi tiếng làm quà mang về cho người thân. Trên đường về từ Đồng Tháp, bạn sẽ dễ bắt gặp những dãy hàng treo đầy nem đỏ au bắt mắt – hình ảnh đặc trưng của vùng đất này.
+15. Cá Thòi Lòi Nướng (Cà Mau) – Đặc Sản Từ Loài Cá “Leo Cây”
+Cá thòi lòi nghe tên đã đủ tò mò: loài cá biết bò trên bùn, thậm chí leo lên rễ đước ở rừng Cà Mau. Thịt cá trắng, săn chắc, thường được người dân ướp gia vị rồi nướng trực tiếp trên than hồng. Mùi thơm quyện với mùi bùn non đặc trưng của miền đất mũi tạo nên hương vị “có một không hai”. Ăn kèm rau sống, muối tiêu chanh hoặc mắm me là chuẩn bài. 
+Món ăn này vừa độc lạ, vừa thể hiện sự gắn bó của người dân Cà Mau với hệ sinh thái rừng ngập mặn. Nếu bạn muốn thử cảm giác ăn món “cá leo cây”, nhất định phải đến đúng nơi để trải nghiệm.
+16. Lẩu Cá Linh – Thơm Ngon Mùa Nước Nổi
+Mỗi năm khi mùa nước nổi về, cá linh theo con nước tràn về khắp các cánh đồng. Người miền Tây biến nguyên liệu dân dã này thành món lẩu trứ danh. Nồi lẩu cá linh nóng hổi, chua nhẹ từ me, thêm bông điên điển vàng ươm, rau nhút, kèo nèo và nhiều loại rau đồng quê.
+Cá linh nhỏ, xương mềm, ngọt thịt, ăn cùng rau vừa giòn vừa mát, tạo nên hương vị đậm chất mùa lũ miền Tây. Ngồi bên bờ sông, thưởng thức nồi lẩu cá linh trong buổi chiều se se lạnh, bạn sẽ hiểu thế nào là “ăn mùa nào thức nấy” của người miền sông nước.
+17. Đuông Dừa Bến Tre – Trải Nghiệm Ẩm Thực “Thử Thách”
+Đuông dừa là ấu trùng sống trong thân cây dừa, nghe thì lạ lẫm nhưng lại là món đặc sản có tiếng ở Bến Tre. Nhiều người can đảm thường thử đuông dừa sống cùng nước mắm, béo ngậy và bùi. Nếu ngại, bạn có thể chọn cách chế biến an toàn hơn như chiên giòn, nướng hoặc hấp xôi. Vị béo của đuông hòa với vị mặn ngọt của gia vị tạo thành hương vị khó quên. 
+18. Kẹo Dừa Bến Tre – Ngọt Ngào Miền Xứ Dừa
+Nếu phải chọn một món làm “linh hồn” của Bến Tre, đó chắc chắn là kẹo dừa. Những viên kẹo nhỏ xinh, được làm từ nước cốt dừa, mạch nha và đường, khi cắn vào vừa dẻo vừa béo. Giờ đây, kẹo dừa còn có nhiều hương vị mới như sầu riêng, ca cao, lá dứa… phù hợp với mọi khẩu vị. Đây không chỉ là món ăn vặt dân dã mà còn là đặc sản được nhiều du khách mua về làm quà cho bạn bè, người thân. Đi Bến Tre, bạn sẽ dễ dàng bắt gặp các cơ sở sản xuất kẹo dừa thủ công, vừa tham quan vừa nếm thử ngay tại chỗ.
